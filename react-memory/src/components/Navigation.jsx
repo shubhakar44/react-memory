@@ -46,6 +46,17 @@ function Navigation() {
         >
           DOM Retained
         </Link>
+         <Link 
+          to="/global-cache" 
+          style={{
+            textDecoration: 'none',
+            color: '#646cff',
+            fontWeight: 'bold',
+            fontSize: '1.1rem'
+          }}
+        >
+          Global Cache
+        </Link>
       </div>
     </nav>
   )
